@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>TMAP 경로 실행 중...</title>
+    <script>
+        window.onload = function() {
+            const params = new URLSearchParams(window.location.search);
+            const tmapUrl = params.get('url');
+            if (tmapUrl) {
+                window.location.href = tmapUrl;
+            }
+        };
+    </script>
+</head>
+<body>
+    <p>티맵(TMAP)을 실행하고 있습니다. 잠시만 기다려주세요...</p>
+</body>
+</html>
